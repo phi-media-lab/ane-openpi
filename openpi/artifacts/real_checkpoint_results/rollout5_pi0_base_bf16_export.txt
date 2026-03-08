@@ -1,0 +1,17 @@
+checkpoint=~/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16/model.safetensors
+config=pi0_aloha_sim
+prefix_mode=text_only
+prefix_binding=frozen_prefix
+export_target=rollout
+rollout_steps=5
+export_format=coreml
+export_precision=float32
+mlpackage=artifacts/rollout5_pi0_base_bf16_frozen.mlpackage
+metadata=artifacts/rollout5_pi0_base_bf16_frozen.json
+mlpackage_size=603M
+num_layers=18
+prefix_pad_masks_shape=[1,48]
+prefix_offsets_shape=[1,1]
+state_shape=[1,32]
+key_cache_shape=[1,1,48,256]
+value_cache_shape=[1,1,48,256]

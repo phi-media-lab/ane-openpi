@@ -1,0 +1,13 @@
+{
+  "default_device": "Device(gpu, 0)",
+  "shape": [
+    1,
+    50,
+    32
+  ],
+  "steps": 8,
+  "benchmark_iters": 10,
+  "first_sec": 0.010776,
+  "benchmark_total_sec": 0.000347,
+  "benchmark_ms_per_iter": 0.034663
+}

@@ -1,0 +1,36 @@
+{
+  "source_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_feed.npz",
+  "output_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_feed.npz",
+  "keys": [
+    "key_cache_packed",
+    "state_workaround",
+    "value_cache_packed",
+    "x_init"
+  ],
+  "shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ],
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "bytes": 30088614
+}

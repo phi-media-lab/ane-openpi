@@ -1,0 +1,20 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "prefix_mode": "observation",
+  "prefix_device": "cpu",
+  "rollout_device": "mps",
+  "rollout_steps": 8,
+  "load_sec": 361.054167,
+  "prefix_sec": 119.40225,
+  "move_sec": 132.1642,
+  "first_sec": 2.359944,
+  "benchmark_total_sec": 4.223553,
+  "benchmark_ms_per_iter": 1407.850847,
+  "output_shape": [
+    1,
+    50,
+    32
+  ]
+}

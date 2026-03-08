@@ -1,0 +1,83 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_fp16.mlpackage",
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_fp16_cpu_and_ne.mlmodelc",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "prefix_mode": "observation",
+  "export_precision": "float16",
+  "compute_unit": "cpu_and_ne",
+  "seed": 0,
+  "warmup_iters": 1,
+  "benchmark_iters": 3,
+  "feed_npz": null,
+  "save_feed_npz": "openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_bridge_v1_driver_runtime_feed.npz",
+  "load_sec": 179.003036,
+  "prefix_sec": 52.871945,
+  "prefix_len": 816,
+  "num_layers": 18,
+  "frozen_aux_keys": [
+    "prefix_pad_masks",
+    "prefix_offsets"
+  ],
+  "frozen_aux_shapes": {
+    "prefix_pad_masks": [
+      1,
+      816
+    ],
+    "prefix_offsets": [
+      1,
+      1
+    ]
+  },
+  "feed_shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ],
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "feed_source": "runtime_prepare_prefix",
+  "saved_feed_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_bridge_v1_driver_runtime_feed.npz",
+  "saved_feed_npz_bytes": 15044838,
+  "compile_sec": 0.0,
+  "runtime_load_sec": 80.497612,
+  "first_predict_sec": 0.221671,
+  "first_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  },
+  "warmup_total_sec": 0.168299,
+  "warmup_ms_per_iter": 168.299,
+  "benchmark_total_ms": 542.667417,
+  "benchmark_ms_per_iter": 180.889139,
+  "final_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  }
+}

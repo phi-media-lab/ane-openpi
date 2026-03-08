@@ -1,0 +1,60 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "benchmark_iters": 20,
+  "default_device": "Device(gpu, 0)",
+  "prototype": "native_mlx_embed_prefix_assembly",
+  "notes": [
+    "This prototype keeps image embeddings on the host side and moves only prefix assembly + language token embedding into MLX.",
+    "It is the intended first step before deciding whether the active vision stream should also migrate to MLX."
+  ],
+  "load_sec": 161.220892,
+  "prefix_sec": 1.481317,
+  "build_sec": 15.777911,
+  "first_sec": 0.863221,
+  "benchmark_total_sec": 0.001345,
+  "benchmark_ms_per_iter": 0.067273,
+  "image_embed_secs": [
+    10.341451,
+    0.666258,
+    0.48721
+  ],
+  "num_image_streams": 3,
+  "image_keys": [
+    "base_0_rgb",
+    "left_wrist_0_rgb",
+    "right_wrist_0_rgb"
+  ],
+  "lang_tokens_shape": [
+    1,
+    48
+  ],
+  "prefix_embs_shape": [
+    1,
+    816,
+    2048
+  ],
+  "prefix_pad_masks_shape": [
+    1,
+    816
+  ],
+  "prefix_att_masks_shape": [
+    1,
+    816
+  ],
+  "emb_metrics": {
+    "max_abs_diff": 3.052e-05,
+    "mean_abs_diff": 4e-08,
+    "rms_diff": 2.4e-07
+  },
+  "pad_mask_metrics": {
+    "all_equal": true,
+    "num_mismatched": 0
+  },
+  "att_mask_metrics": {
+    "all_equal": true,
+    "num_mismatched": 0
+  }
+}

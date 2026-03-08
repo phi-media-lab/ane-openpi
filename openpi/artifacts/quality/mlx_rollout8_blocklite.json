@@ -1,0 +1,40 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "rollout_steps": 8,
+  "benchmark_iters": 20,
+  "default_device": "Device(gpu, 0)",
+  "prototype": "native_mlx_rollout8_blocklite",
+  "surrogate_notes": [
+    "Uses real checkpoint and real prepared prefix to derive frozen constants.",
+    "Implements the real non-pi05 suffix embedding path and one real Gemma expert block with actual weights.",
+    "Still does not use real prefix KV attention; prefix information is compressed into frozen prefix_summary constants."
+  ],
+  "load_sec": 184.693539,
+  "prefix_sec": 68.50123,
+  "build_sec": 1.132357,
+  "first_sec": 1.735404,
+  "benchmark_total_sec": 0.046309,
+  "benchmark_ms_per_iter": 2.31544,
+  "output_shape": [
+    1,
+    50,
+    32
+  ],
+  "state_shape": [
+    1,
+    32
+  ],
+  "prefix_summary_shape": [
+    1,
+    512
+  ],
+  "width": 1024,
+  "action_dim": 32,
+  "action_horizon": 50,
+  "num_heads": 8,
+  "num_kv_heads": 1,
+  "head_dim": 256,
+  "seq_len": 51
+}

@@ -1,0 +1,394 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": null,
+  "observation_paths": [
+    "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+    "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row001024.npz",
+    "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row002048.npz",
+    "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row004096.npz"
+  ],
+  "device": "cpu",
+  "rollout_steps": 8,
+  "seed": 0,
+  "load_sec": 171.761131,
+  "observation_results": [
+    {
+      "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+      "prefix_ref_sec": 65.556688,
+      "prefix_cheap_sec": 56.769944,
+      "rollout_ref_sec": 8.231324,
+      "rollout_cheap_sec": 1.315842,
+      "image_keys": [
+        "base_0_rgb",
+        "left_wrist_0_rgb",
+        "right_wrist_0_rgb"
+      ],
+      "stream_ref": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "stream_cheap": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "prefix_len": 816,
+      "active_tokens": 260,
+      "inactive_tokens": 556,
+      "key_cache_all_metrics": {
+        "max_abs_diff": 16.38183022,
+        "mean_abs_diff": 0.73481917,
+        "rms_diff": 1.22439957
+      },
+      "key_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "key_cache_inactive_metrics": {
+        "max_abs_diff": 16.38183022,
+        "mean_abs_diff": 1.07843959,
+        "rms_diff": 1.48330736
+      },
+      "value_cache_all_metrics": {
+        "max_abs_diff": 28.03966522,
+        "mean_abs_diff": 1.00296044,
+        "rms_diff": 1.68722785
+      },
+      "value_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "value_cache_inactive_metrics": {
+        "max_abs_diff": 28.03966522,
+        "mean_abs_diff": 1.47197127,
+        "rms_diff": 2.04400182
+      },
+      "rollout_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      }
+    },
+    {
+      "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row001024.npz",
+      "prefix_ref_sec": 56.35662,
+      "prefix_cheap_sec": 59.8567,
+      "rollout_ref_sec": 8.189048,
+      "rollout_cheap_sec": 1.30048,
+      "image_keys": [
+        "base_0_rgb",
+        "left_wrist_0_rgb",
+        "right_wrist_0_rgb"
+      ],
+      "stream_ref": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "stream_cheap": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "prefix_len": 816,
+      "active_tokens": 260,
+      "inactive_tokens": 556,
+      "key_cache_all_metrics": {
+        "max_abs_diff": 16.70382309,
+        "mean_abs_diff": 0.74247354,
+        "rms_diff": 1.23053777
+      },
+      "key_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "key_cache_inactive_metrics": {
+        "max_abs_diff": 16.70382309,
+        "mean_abs_diff": 1.08967388,
+        "rms_diff": 1.49074292
+      },
+      "value_cache_all_metrics": {
+        "max_abs_diff": 22.13822746,
+        "mean_abs_diff": 1.00569165,
+        "rms_diff": 1.69499075
+      },
+      "value_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "value_cache_inactive_metrics": {
+        "max_abs_diff": 22.13822746,
+        "mean_abs_diff": 1.47597897,
+        "rms_diff": 2.05340719
+      },
+      "rollout_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      }
+    },
+    {
+      "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row002048.npz",
+      "prefix_ref_sec": 61.118158,
+      "prefix_cheap_sec": 62.508098,
+      "rollout_ref_sec": 8.110303,
+      "rollout_cheap_sec": 1.335483,
+      "image_keys": [
+        "base_0_rgb",
+        "left_wrist_0_rgb",
+        "right_wrist_0_rgb"
+      ],
+      "stream_ref": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "stream_cheap": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "prefix_len": 816,
+      "active_tokens": 260,
+      "inactive_tokens": 556,
+      "key_cache_all_metrics": {
+        "max_abs_diff": 16.69114304,
+        "mean_abs_diff": 0.73778844,
+        "rms_diff": 1.22251022
+      },
+      "key_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "key_cache_inactive_metrics": {
+        "max_abs_diff": 16.69114304,
+        "mean_abs_diff": 1.08279765,
+        "rms_diff": 1.48101735
+      },
+      "value_cache_all_metrics": {
+        "max_abs_diff": 23.35133743,
+        "mean_abs_diff": 1.02526712,
+        "rms_diff": 1.73949349
+      },
+      "value_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "value_cache_inactive_metrics": {
+        "max_abs_diff": 23.35133743,
+        "mean_abs_diff": 1.50470901,
+        "rms_diff": 2.10732007
+      },
+      "rollout_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      }
+    },
+    {
+      "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row004096.npz",
+      "prefix_ref_sec": 59.307486,
+      "prefix_cheap_sec": 57.415136,
+      "rollout_ref_sec": 8.824504,
+      "rollout_cheap_sec": 1.29285,
+      "image_keys": [
+        "base_0_rgb",
+        "left_wrist_0_rgb",
+        "right_wrist_0_rgb"
+      ],
+      "stream_ref": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "real",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "stream_cheap": [
+        {
+          "active": true,
+          "mode": "real",
+          "tokens": 256,
+          "key": "base_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "left_wrist_0_rgb"
+        },
+        {
+          "active": false,
+          "mode": "zeroed",
+          "tokens": 256,
+          "key": "right_wrist_0_rgb"
+        }
+      ],
+      "prefix_len": 816,
+      "active_tokens": 260,
+      "inactive_tokens": 556,
+      "key_cache_all_metrics": {
+        "max_abs_diff": 16.90560341,
+        "mean_abs_diff": 0.74148005,
+        "rms_diff": 1.23115265
+      },
+      "key_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "key_cache_inactive_metrics": {
+        "max_abs_diff": 16.90560341,
+        "mean_abs_diff": 1.08821487,
+        "rms_diff": 1.49148703
+      },
+      "value_cache_all_metrics": {
+        "max_abs_diff": 23.0852375,
+        "mean_abs_diff": 1.02021837,
+        "rms_diff": 1.73991442
+      },
+      "value_cache_active_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      },
+      "value_cache_inactive_metrics": {
+        "max_abs_diff": 23.0852375,
+        "mean_abs_diff": 1.49729836,
+        "rms_diff": 2.10783052
+      },
+      "rollout_metrics": {
+        "max_abs_diff": 0.0,
+        "mean_abs_diff": 0.0,
+        "rms_diff": 0.0
+      }
+    }
+  ],
+  "aggregate": {
+    "num_observations": 4,
+    "avg_prefix_ref_sec": 60.584738,
+    "avg_prefix_cheap_sec": 59.1374695,
+    "avg_rollout_ref_sec": 8.33879475,
+    "avg_rollout_cheap_sec": 1.31116375,
+    "avg_key_cache_active_max_abs_diff": 0.0,
+    "avg_value_cache_active_max_abs_diff": 0.0,
+    "avg_rollout_max_abs_diff": 0.0,
+    "avg_rollout_mean_abs_diff": 0.0,
+    "avg_rollout_rms_diff": 0.0,
+    "all_zero_rollout_diff": true
+  },
+  "notes": [
+    "This ablation replaces inactive image-stream embeddings with zero tensors while preserving prefix_pad_masks.",
+    "The goal is to decide whether inactive streams can take a cheap path without materially changing active-prefix caches or rollout outputs."
+  ]
+}

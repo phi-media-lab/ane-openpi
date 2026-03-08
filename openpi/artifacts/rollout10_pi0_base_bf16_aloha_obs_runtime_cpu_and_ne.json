@@ -1,0 +1,10 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "compute_unit": "cpu_and_ne",
+  "seed": 0,
+  "input_fill": "normal",
+  "warmup_iters": 0,
+  "benchmark_iters": 1,
+  "e5rt_cache_dir": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "cache_bytes_before": 19612423972
+}

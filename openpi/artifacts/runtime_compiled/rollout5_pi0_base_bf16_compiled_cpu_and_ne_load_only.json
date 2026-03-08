@@ -1,0 +1,31 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout5_pi0_base_bf16_frozen.mlpackage",
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout5_pi0_base_bf16_frozen_cpu_and_ne.mlmodelc",
+  "compute_unit": "cpu_and_ne",
+  "seed": 0,
+  "input_fill": "normal",
+  "warmup_iters": 0,
+  "benchmark_iters": 3,
+  "force_recompile": false,
+  "skip_predict": true,
+  "e5rt_cache_dir": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "inputs": [
+    {
+      "name": "x_init",
+      "shape": [
+        1,
+        50,
+        32
+      ]
+    }
+  ],
+  "outputs": [
+    "v_t"
+  ],
+  "cache_bytes_before": 36131313029,
+  "compile_needed": true,
+  "compile_sec": 0.703275,
+  "cache_bytes_after_compile": 36131313029,
+  "load_sec": 50.999601,
+  "cache_bytes_after_load": 36131318950
+}

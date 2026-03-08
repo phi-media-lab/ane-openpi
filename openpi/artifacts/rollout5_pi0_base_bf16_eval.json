@@ -1,0 +1,42 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "model_path": "artifacts/rollout5_pi0_base_bf16_frozen.mlpackage",
+  "observation_path": "artifacts/observation_template_debug.npz",
+  "prefix_mode": "text_only",
+  "rollout_steps": 5,
+  "load_sec": 160.031317,
+  "prefix_sec": 22.509299,
+  "torch_rollout_sec": 1.076102,
+  "torch_shape": [
+    1,
+    50,
+    32
+  ],
+  "cpu_only": {
+    "total_ms": 354.957958,
+    "ms_per_iter": 177.478979,
+    "benchmark_iters": 2,
+    "max_abs_diff": 0.20943117141723633,
+    "mean_abs_diff": 0.037063274532556534,
+    "rms_diff": 0.05613630637526512,
+    "coreml_shape": [
+      1,
+      50,
+      32
+    ]
+  },
+  "cpu_and_ne": {
+    "total_ms": 123.398291,
+    "ms_per_iter": 61.699146,
+    "benchmark_iters": 2,
+    "max_abs_diff": 0.02853536605834961,
+    "mean_abs_diff": 0.004123446065932512,
+    "rms_diff": 0.0061453948728740215,
+    "coreml_shape": [
+      1,
+      50,
+      32
+    ]
+  }
+}

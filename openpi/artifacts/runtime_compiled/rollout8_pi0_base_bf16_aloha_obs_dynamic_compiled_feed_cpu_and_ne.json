@@ -1,0 +1,375 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout8_pi0_base_bf16_aloha_obs_dynamic.mlpackage",
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_cpu_and_ne.mlmodelc",
+  "feed_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_feed.npz",
+  "compute_unit": "cpu_and_ne",
+  "seed": 0,
+  "input_fill": "normal",
+  "warmup_iters": 1,
+  "benchmark_iters": 3,
+  "force_recompile": false,
+  "skip_predict": false,
+  "e5rt_cache_dir": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "inputs": [
+    {
+      "name": "x_init",
+      "shape": [
+        1,
+        50,
+        32
+      ]
+    },
+    {
+      "name": "prefix_pad_masks",
+      "shape": [
+        1,
+        816
+      ]
+    },
+    {
+      "name": "prefix_offsets",
+      "shape": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "state_workaround",
+      "shape": [
+        1,
+        32
+      ]
+    },
+    {
+      "name": "key_cache_0",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_1",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_2",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_3",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_4",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_5",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_6",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_7",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_8",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_9",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_10",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_11",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_12",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_13",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_14",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_15",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_16",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "key_cache_17",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_0",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_1",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_2",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_3",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_4",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_5",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_6",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_7",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_8",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_9",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_10",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_11",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_12",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_13",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_14",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_15",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_16",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    },
+    {
+      "name": "value_cache_17",
+      "shape": [
+        1,
+        1,
+        816,
+        256
+      ]
+    }
+  ],
+  "outputs": [
+    "v_t"
+  ],
+  "cache_bytes_before": 25371669120,
+  "compile_needed": true,
+  "compile_sec": 1.098005,
+  "cache_bytes_after_compile": 25371669120
+}

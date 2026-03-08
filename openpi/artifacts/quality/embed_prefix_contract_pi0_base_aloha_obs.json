@@ -1,0 +1,179 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "load_sec": 168.278313,
+  "preprocess_sec": 0.000853,
+  "embed_prefix_sec": 1.946449,
+  "image_embed_secs": [
+    11.247871,
+    0.624799,
+    0.483301
+  ],
+  "lang_embed_sec": 0.002049,
+  "state_shape": [
+    1,
+    32
+  ],
+  "state_dtype": "torch.float32",
+  "image_input_shapes": [
+    {
+      "key": "base_0_rgb",
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "key": "left_wrist_0_rgb",
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "key": "right_wrist_0_rgb",
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "dtype": "torch.float32"
+    }
+  ],
+  "image_mask_shapes": [
+    {
+      "key": "base_0_rgb",
+      "shape": [
+        1
+      ],
+      "active": [
+        true
+      ]
+    },
+    {
+      "key": "left_wrist_0_rgb",
+      "shape": [
+        1
+      ],
+      "active": [
+        false
+      ]
+    },
+    {
+      "key": "right_wrist_0_rgb",
+      "shape": [
+        1
+      ],
+      "active": [
+        false
+      ]
+    }
+  ],
+  "image_embed_shapes": [
+    {
+      "key": "base_0_rgb",
+      "shape": [
+        1,
+        256,
+        2048
+      ]
+    },
+    {
+      "key": "left_wrist_0_rgb",
+      "shape": [
+        1,
+        256,
+        2048
+      ]
+    },
+    {
+      "key": "right_wrist_0_rgb",
+      "shape": [
+        1,
+        256,
+        2048
+      ]
+    }
+  ],
+  "image_embed_dtypes": [
+    {
+      "key": "base_0_rgb",
+      "dtype": "torch.float32"
+    },
+    {
+      "key": "left_wrist_0_rgb",
+      "dtype": "torch.float32"
+    },
+    {
+      "key": "right_wrist_0_rgb",
+      "dtype": "torch.float32"
+    }
+  ],
+  "image_token_counts": [
+    {
+      "key": "base_0_rgb",
+      "tokens": 256
+    },
+    {
+      "key": "left_wrist_0_rgb",
+      "tokens": 256
+    },
+    {
+      "key": "right_wrist_0_rgb",
+      "tokens": 256
+    }
+  ],
+  "num_image_streams": 3,
+  "lang_tokens_shape": [
+    1,
+    48
+  ],
+  "lang_tokens_dtype": "torch.int64",
+  "lang_masks_shape": [
+    1,
+    48
+  ],
+  "lang_masks_dtype": "torch.bool",
+  "lang_active_tokens": [
+    4
+  ],
+  "lang_embed_shape": [
+    1,
+    48,
+    2048
+  ],
+  "lang_embed_dtype": "torch.float32",
+  "prefix_embs_shape": [
+    1,
+    816,
+    2048
+  ],
+  "prefix_embs_dtype": "torch.float32",
+  "prefix_pad_masks_shape": [
+    1,
+    816
+  ],
+  "prefix_pad_masks_dtype": "torch.bool",
+  "prefix_att_masks_shape": [
+    1,
+    816
+  ],
+  "prefix_att_masks_dtype": "torch.bool",
+  "prefix_len": 816,
+  "prefix_active_tokens": [
+    260
+  ],
+  "notes": [
+    "This artifact isolates the real embed_prefix() contract before any prefix-only transformer/cache generation.",
+    "It is the source-of-truth contract for deciding what part of embed_prefix should migrate to MLX."
+  ]
+}

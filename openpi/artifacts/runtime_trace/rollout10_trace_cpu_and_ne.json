@@ -1,0 +1,15 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "unique_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_trace/rollout10_pi0_base_bf16_aloha_obs_frozen_b1431f8ea6d0.mlpackage",
+  "compute_unit": "cpu_and_ne",
+  "timeout_sec": 90,
+  "token": "b1431f8ea6d0",
+  "trace_cache_root": "/Users/fbsh/Library/Caches",
+  "trace_tmp_root": "/private/var/folders/sd/ryn7f7613mj3cdgb_cc_mk_80000gn/T",
+  "run": {
+    "status": "timeout",
+    "elapsed_sec": 90.028222,
+    "stdout": "",
+    "stderr": "Torch version 2.7.1 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested."
+  }
+}

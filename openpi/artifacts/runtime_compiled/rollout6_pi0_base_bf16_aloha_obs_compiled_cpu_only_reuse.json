@@ -1,0 +1,57 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout6_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout6_pi0_base_bf16_aloha_obs_cpu_only.mlmodelc",
+  "compute_unit": "cpu_only",
+  "seed": 0,
+  "input_fill": "normal",
+  "warmup_iters": 0,
+  "benchmark_iters": 3,
+  "force_recompile": false,
+  "skip_predict": false,
+  "e5rt_cache_dir": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "inputs": [
+    {
+      "name": "x_init",
+      "shape": [
+        1,
+        50,
+        32
+      ]
+    }
+  ],
+  "outputs": [
+    "v_t"
+  ],
+  "cache_bytes_before": 30455239980,
+  "compile_needed": false,
+  "compile_sec": 0.0,
+  "cache_bytes_after_compile": 30455239980,
+  "load_sec": 0.270128,
+  "cache_bytes_after_load": 30455239980,
+  "feed_shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ]
+  },
+  "first_predict_sec": 5.194447,
+  "first_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  },
+  "cache_bytes_after_first_predict": 30455239980,
+  "benchmark_total_sec": 0.845225,
+  "benchmark_ms_per_iter": 281.741639,
+  "final_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  },
+  "cache_bytes_after_benchmark": 30455239980
+}

@@ -1,0 +1,2214 @@
+{
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne.mlmodelc",
+  "alias_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+  "compute_unit": "cpu_and_ne",
+  "timeout_sec": 60,
+  "poll_interval_sec": 2.0,
+  "trace_cache_root": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "trace_tmp_root": "/private/var/folders/sd/ryn7f7613mj3cdgb_cc_mk_80000gn/T",
+  "token": "ec61c80e410c",
+  "snapshots": [
+    {
+      "elapsed_sec": 0.001,
+      "child_state": null,
+      "ps": {
+        "raw": "76384 76378 R    00:00   4192 /Users/fbsh/ane-openpi/openpi/.venv/bin/python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 2.098,
+      "child_state": null,
+      "ps": {
+        "raw": "76384 76378 R    00:02 208224 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 4.144,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 R    00:04 442368 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 64,
+          "mtime": 1772814202.0586958
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 6.196,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 R    00:06 473856 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 64,
+          "mtime": 1772814202.6614192
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 8.241,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 R    00:08 474032 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 64,
+          "mtime": 1772814202.6614192
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 10.293,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 R    00:10 483216 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 64,
+          "mtime": 1772814202.6614192
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 12.341,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 R    00:12 483216 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 64,
+          "mtime": 1772814202.6614192
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 14.394,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 R    00:14 486288 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 64,
+          "mtime": 1772814202.6614192
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 16.442,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:16 729808 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 270977280,
+          "mtime": 1772814214.6968765
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 106496,
+          "mtime": 1772814214.6315634
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 18.493,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:18 983952 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 615242688,
+          "mtime": 1772814216.741504
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 241664,
+          "mtime": 1772814216.7392128
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 20.54,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:20 1017952 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 22.588,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:22 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 24.636,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:24 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 26.69,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:26 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 28.741,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:28 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 30.791,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:31 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 32.841,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:33 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 34.895,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:35 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 36.949,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:37 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 38.998,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:39 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 41.049,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:41 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 43.107,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:43 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 45.169,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:45 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 47.223,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:47 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 49.275,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:49 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 51.331,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:51 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 53.38,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:53 1013632 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 55.436,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:55 1013600 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 57.509,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:57 1013600 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 59.61,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    00:59 1013600 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    },
+    {
+      "elapsed_sec": 61.689,
+      "child_state": {
+        "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+        "compute_unit": "cpu_and_ne",
+        "stage": "before_load"
+      },
+      "ps": {
+        "raw": "76384 76378 S    01:01 1013600 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc')\\012child_json = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/child_ec61c80e410c.json')\\012compute_unit = 'cpu_and_ne'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012def write(payload):\\012    child_json.parent.mkdir(parents=True, exist_ok=True)\\012    child_json.write_text(json.dumps(payload, indent=2) + \"\\n\")\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012write(payload)\\012start = time.perf_counter()\\012model = ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012write(payload)\\012print(json.dumps(payload, indent=2))\\012"
+      },
+      "cache_recent": [
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+          "is_dir": false,
+          "size_bytes": 2545493,
+          "mtime": 1772814217.44857
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+          "is_dir": false,
+          "size_bytes": 645595200,
+          "mtime": 1772814217.0382063
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+          "is_dir": true,
+          "size_bytes": 128,
+          "mtime": 1772814213.1316652
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1299453
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1298711
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.129802
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814213.1297324
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814202.0587149
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+          "is_dir": true,
+          "size_bytes": 2880,
+          "mtime": 1772814201.8824947
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+          "is_dir": false,
+          "size_bytes": 64,
+          "mtime": 1772814201.8823745
+        },
+        {
+          "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+          "is_dir": true,
+          "size_bytes": 96,
+          "mtime": 1772814201.8822768
+        }
+      ],
+      "tmp_recent": []
+    }
+  ],
+  "run": {
+    "status": "timeout",
+    "elapsed_sec": 61.797246,
+    "stdout": "",
+    "stderr": "Torch version 2.7.1 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested."
+  },
+  "child_final": {
+    "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_and_ne_ec61c80e410c.mlmodelc",
+    "compute_unit": "cpu_and_ne",
+    "stage": "before_load"
+  },
+  "final_cache_recent": [
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/model.mil",
+      "is_dir": false,
+      "size_bytes": 2545493,
+      "mtime": 1772814217.44857
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model/weights1.bin",
+      "is_dir": false,
+      "size_bytes": 645595200,
+      "mtime": 1772814217.0382063
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane/ane_mil_model",
+      "is_dir": true,
+      "size_bytes": 128,
+      "mtime": 1772814213.1316652
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main/main_ane",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772814213.1299453
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle/main",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772814213.1298711
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle/H13G.bundle",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772814213.129802
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD/DDF0AC92FC627483D4D5130B00C3E9F665CD96BF52682ECB87076A5F85B16D92.tmp.76384_4316678576.bundle",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772814213.1297324
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2FE11A76C2E9816FF03175465672D733CDC7E462CD2DB894B3985C729EB0BEDD",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772814202.0587149
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+      "is_dir": true,
+      "size_bytes": 2880,
+      "mtime": 1772814201.8824947
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D/model.milhash",
+      "is_dir": false,
+      "size_bytes": 64,
+      "mtime": 1772814201.8823745
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/559CFB27BEADD1EE18EA80DE62A64D636C7BCC062631CAB341775E8F1F801E3D",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772814201.8822768
+    }
+  ],
+  "final_tmp_recent": []
+}

@@ -1,0 +1,46 @@
+{
+  "frozen": {
+    "cpu_only": {
+      "load_sec": 31.054064,
+      "benchmark_iters": 3,
+      "ms_per_iter": 367.174403,
+      "output_shape": [
+        1,
+        50,
+        32
+      ]
+    },
+    "cpu_and_ne": {
+      "load_sec": 72.227753,
+      "benchmark_iters": 3,
+      "ms_per_iter": 193.843292,
+      "output_shape": [
+        1,
+        50,
+        32
+      ]
+    }
+  },
+  "dynamic": {
+    "cpu_only": {
+      "load_sec": 47.286549,
+      "benchmark_iters": 3,
+      "ms_per_iter": 381.303056,
+      "output_shape": [
+        1,
+        50,
+        32
+      ]
+    },
+    "cpu_and_ne": {
+      "load_sec": 97.305237,
+      "benchmark_iters": 3,
+      "ms_per_iter": 172.297944,
+      "output_shape": [
+        1,
+        50,
+        32
+      ]
+    }
+  }
+}

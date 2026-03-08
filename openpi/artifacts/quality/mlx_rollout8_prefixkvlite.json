@@ -1,0 +1,38 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "rollout_steps": 8,
+  "benchmark_iters": 20,
+  "default_device": "Device(gpu, 0)",
+  "prototype": "native_mlx_rollout8_prefixkvlite",
+  "surrogate_notes": [
+    "Uses real checkpoint, real prepare_prefix(), and real first-layer prefix KV cache.",
+    "Implements the real non-pi05 suffix embedding path and one real Gemma expert block with actual weights.",
+    "Adds real first-layer prefix KV interaction, but still does not implement the full multi-layer expert stack."
+  ],
+  "load_sec": 292.709091,
+  "prefix_sec": 66.851778,
+  "build_sec": 0.651914,
+  "first_sec": 0.589185,
+  "benchmark_total_sec": 0.059149,
+  "benchmark_ms_per_iter": 2.957458,
+  "output_shape": [
+    1,
+    50,
+    32
+  ],
+  "state_shape": [
+    1,
+    32
+  ],
+  "prefix_len": 816,
+  "width": 1024,
+  "action_dim": 32,
+  "action_horizon": 50,
+  "num_heads": 8,
+  "num_kv_heads": 1,
+  "head_dim": 256,
+  "suffix_len": 51,
+  "total_kv_len": 867
+}

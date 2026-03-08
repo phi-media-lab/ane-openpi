@@ -1,0 +1,20 @@
+{
+  "torch_shape": [
+    1,
+    50,
+    32
+  ],
+  "coreml_shape": [
+    1,
+    50,
+    32
+  ],
+  "max_abs_diff": 1.5151219367980957,
+  "mean_abs_diff": 0.08231841772794724,
+  "rms_diff": 0.2352783120790555,
+  "rollout_steps": 8,
+  "prefix_binding": "flat_inputs",
+  "compute_unit": "cpu_only",
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout8_pi0_base_bf16_aloha_obs_dynamic.mlpackage",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz"
+}

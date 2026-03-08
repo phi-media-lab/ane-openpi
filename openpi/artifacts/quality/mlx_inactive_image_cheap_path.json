@@ -1,0 +1,100 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "rollout_steps": 8,
+  "seed": 0,
+  "load_sec": 191.703228,
+  "prefix_ref_sec": 68.016325,
+  "prefix_cheap_sec": 65.884991,
+  "rollout_ref_sec": 10.268205,
+  "rollout_cheap_sec": 1.732096,
+  "image_keys": [
+    "base_0_rgb",
+    "left_wrist_0_rgb",
+    "right_wrist_0_rgb"
+  ],
+  "stream_ref": [
+    {
+      "active": true,
+      "mode": "real",
+      "tokens": 256,
+      "key": "base_0_rgb"
+    },
+    {
+      "active": false,
+      "mode": "real",
+      "tokens": 256,
+      "key": "left_wrist_0_rgb"
+    },
+    {
+      "active": false,
+      "mode": "real",
+      "tokens": 256,
+      "key": "right_wrist_0_rgb"
+    }
+  ],
+  "stream_cheap": [
+    {
+      "active": true,
+      "mode": "real",
+      "tokens": 256,
+      "key": "base_0_rgb"
+    },
+    {
+      "active": false,
+      "mode": "zeroed",
+      "tokens": 256,
+      "key": "left_wrist_0_rgb"
+    },
+    {
+      "active": false,
+      "mode": "zeroed",
+      "tokens": 256,
+      "key": "right_wrist_0_rgb"
+    }
+  ],
+  "prefix_len": 816,
+  "active_tokens": 260,
+  "inactive_tokens": 556,
+  "key_cache_all_metrics": {
+    "max_abs_diff": 16.38183022,
+    "mean_abs_diff": 0.73481917,
+    "rms_diff": 1.22439957
+  },
+  "key_cache_active_metrics": {
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "rms_diff": 0.0
+  },
+  "key_cache_inactive_metrics": {
+    "max_abs_diff": 16.38183022,
+    "mean_abs_diff": 1.07843959,
+    "rms_diff": 1.48330736
+  },
+  "value_cache_all_metrics": {
+    "max_abs_diff": 28.03966522,
+    "mean_abs_diff": 1.00296044,
+    "rms_diff": 1.68722785
+  },
+  "value_cache_active_metrics": {
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "rms_diff": 0.0
+  },
+  "value_cache_inactive_metrics": {
+    "max_abs_diff": 28.03966522,
+    "mean_abs_diff": 1.47197127,
+    "rms_diff": 2.04400182
+  },
+  "rollout_metrics": {
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "rms_diff": 0.0
+  },
+  "notes": [
+    "This ablation replaces inactive image-stream embeddings with zero tensors while preserving prefix_pad_masks.",
+    "The goal is to decide whether inactive streams can take a cheap path without materially changing active-prefix caches or rollout outputs."
+  ]
+}

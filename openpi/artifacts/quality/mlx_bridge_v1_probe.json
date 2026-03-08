@@ -1,0 +1,56 @@
+{
+  "feed_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_feed_v1.npz",
+  "default_device": "Device(gpu, 0)",
+  "benchmark_iters": 20,
+  "materialize_sec": 0.002247,
+  "first_sec": 0.374636,
+  "benchmark_total_sec": 0.001032,
+  "benchmark_ms_per_iter": 0.051604,
+  "feed_shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ],
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "feed_dtypes": {
+    "x_init": "float16",
+    "state_workaround": "float16",
+    "key_cache_packed": "float16",
+    "value_cache_packed": "float16"
+  },
+  "feed_bytes": {
+    "x_init": 3200,
+    "state_workaround": 64,
+    "key_cache_packed": 7520256,
+    "value_cache_packed": 7520256
+  },
+  "total_feed_bytes": 15043776,
+  "output_shape": [
+    1,
+    50,
+    32
+  ],
+  "notes": [
+    "This probe does not implement prefix generation in MLX.",
+    "It verifies that the full Bridge V1 dynamic tensor boundary can be materialized and passed through a compiled MLX kernel."
+  ]
+}

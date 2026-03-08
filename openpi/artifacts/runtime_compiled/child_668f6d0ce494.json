@@ -1,0 +1,6 @@
+{
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_fp16_cpu_and_ne_668f6d0ce494.mlmodelc",
+  "compute_unit": "cpu_and_ne",
+  "stage": "after_load",
+  "load_sec": 93.36950833299488
+}

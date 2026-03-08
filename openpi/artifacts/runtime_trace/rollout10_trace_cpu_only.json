@@ -1,0 +1,127 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "unique_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_trace/rollout10_pi0_base_bf16_aloha_obs_frozen_f1b17677182f.mlpackage",
+  "compute_unit": "cpu_only",
+  "timeout_sec": 90,
+  "token": "f1b17677182f",
+  "trace_cache_root": "/Users/fbsh/Library/Caches",
+  "trace_tmp_root": "/private/var/folders/sd/ryn7f7613mj3cdgb_cc_mk_80000gn/T",
+  "run": {
+    "status": "completed",
+    "elapsed_sec": 72.37386,
+    "stdout": "{\n  \"stage\": \"after_load\",\n  \"load_sec\": 69.11838725000052,\n  \"inputs\": [\n    \"x_init\"\n  ],\n  \"outputs\": [\n    \"v_t\"\n  ]\n}",
+    "stderr": "Torch version 2.7.1 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested."
+  },
+  "tmp_matches": [],
+  "cache_matches": [],
+  "cache_e5rt_recent": [
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46/FF98E0A290EEAFC3F9952A4A4B548EBDC724FBFC5008110F4392064B49511E03.bundle/H13G.bundle/main/main_bnns/bnns_program.bnnsir",
+      "is_dir": false,
+      "size_bytes": 6315022426,
+      "mtime": 1772812026.3131392
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772812026.3120918
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46/FF98E0A290EEAFC3F9952A4A4B548EBDC724FBFC5008110F4392064B49511E03.bundle/H13G.bundle/H13G.e5",
+      "is_dir": false,
+      "size_bytes": 2448,
+      "mtime": 1772812026.289118
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46/FF98E0A290EEAFC3F9952A4A4B548EBDC724FBFC5008110F4392064B49511E03.bundle/H13G.bundle",
+      "is_dir": true,
+      "size_bytes": 128,
+      "mtime": 1772812026.2890306
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/com.apple.remindd/com.apple.e5rt.e5bundlecache/25D125/9F50E6236A8AE79B07DD824B63C102930F0E4CA5B68BB022DF484AAD637A4C5E/105D04F5D9B776065066A381986A823EABD8AE711A16F296FD092E7EC75831CC.bundle/H13G.bundle/main/main_mps_graph/main_mps_graph.mpsgraphpackage",
+      "is_dir": true,
+      "size_bytes": 160,
+      "mtime": 1772812017.989255
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/DA0D2EEFF12D9A998DFB7894A8DA183BA3EDC8FB1C16723190FB1E805C4A0626/4DF393B16B048EC30CF3ACB0FAB889DF90EE7C5900FAF8591DDB40E5AF1B575B.bundle/H13G.bundle/main/main_ane",
+      "is_dir": true,
+      "size_bytes": 64,
+      "mtime": 1772812017.9360125
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/87F4563E9305FF76FEAB6FF457DF17FAF5A3D60B41DEB50D2263D901CBBC3392/FEF4FE554AC09C40882642FD4FBC3715DC90D061F910F3130F176EA90E8B40A2.bundle/H13G.bundle/main/main_mps_graph/main_mps_graph.mpsgraphpackage",
+      "is_dir": true,
+      "size_bytes": 160,
+      "mtime": 1772812017.905627
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/4AF55F1C141D607840ECAC8EF745B2B357F23281DFE87BE2F5F8AF77BDC145B3/1663EECCD7304066C5660F02D5A12257A186CCAE1E9B1B8AEF2A559BE41B02A7.bundle/H13G.bundle/main/main_ane",
+      "is_dir": true,
+      "size_bytes": 64,
+      "mtime": 1772812017.815734
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/2EAF6DB82C60CBBAC570F1AFE84040EAD983356074456917F7DC0702AF5D8C80/0AAFC2F790F7A3A3F09D295773FD89A837E7600A578DEFDDC615F3A67F42B812.bundle/H13G.bundle/main/main_mps_graph/main_mps_graph.mpsgraphpackage",
+      "is_dir": true,
+      "size_bytes": 128,
+      "mtime": 1772812017.7673109
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/3D2317827A1F60AA0A277964B3DACD96B66DD549A3FEC9214C6EF88ABF83DA77/0D36BFEF6634EAF7121A679B5A923D85E600111209F14E6C03AC82EE229FBEA8.bundle/H13G.bundle/main/main_mps_graph/main_mps_graph.mpsgraphpackage",
+      "is_dir": true,
+      "size_bytes": 64,
+      "mtime": 1772812017.73602
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/3AD7EB8EBC773770B092154710408CD1BA68AC0E2B8DA5D53F9FA1BC1A2A6490/15AD1C256B33FDDFC3F0C2A12F30AFC8AFF250920A2646A91534EC34623C5BEB.bundle/H13G.bundle",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772812017.725854
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/python/com.apple.e5rt.e5bundlecache/25D125/F1E7896B2B4CA98018B96460ABB58C451DBCF152AB62CB4E1921A5ADCAB1FC5F/C97B5E5961DAECE5019772B0ECD762E348625A7E992651DA9ED97E1041990A1F.bundle/H13G.bundle",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772812017.7031782
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46/FF98E0A290EEAFC3F9952A4A4B548EBDC724FBFC5008110F4392064B49511E03.bundle/H13G.bundle/main/main_bnns",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772811969.6926217
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46/FF98E0A290EEAFC3F9952A4A4B548EBDC724FBFC5008110F4392064B49511E03.bundle/H13G.bundle/main",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772811963.1512587
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/2D78A8DED3D7C4EB2C9602D1E3F8E62A145324A5EFA32129214BAD3A73E00A46/FF98E0A290EEAFC3F9952A4A4B548EBDC724FBFC5008110F4392064B49511E03.bundle",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772811963.1511314
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125",
+      "is_dir": true,
+      "size_bytes": 2624,
+      "mtime": 1772811958.795395
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/21DFDFFCECF622CBB810567C07EB5F21DA4ADA2C8663FCB77782EFE395BFCA54/model.milhash",
+      "is_dir": false,
+      "size_bytes": 64,
+      "mtime": 1772811958.7953117
+    },
+    {
+      "path": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache/25D125/21DFDFFCECF622CBB810567C07EB5F21DA4ADA2C8663FCB77782EFE395BFCA54",
+      "is_dir": true,
+      "size_bytes": 96,
+      "mtime": 1772811958.795237
+    }
+  ]
+}

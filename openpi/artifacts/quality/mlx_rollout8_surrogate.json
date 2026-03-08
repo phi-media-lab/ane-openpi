@@ -1,0 +1,37 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "rollout_steps": 8,
+  "benchmark_iters": 20,
+  "default_device": "Device(gpu, 0)",
+  "prototype": "native_mlx_rollout8_surrogate",
+  "surrogate_notes": [
+    "Uses real checkpoint and real prepared prefix to derive frozen constants.",
+    "Does not implement the full openpi transformer or exact suffix_step semantics.",
+    "Benchmarks a native MLX compiled rollout loop with matching rollout depth and action shape."
+  ],
+  "load_sec": 192.266435,
+  "prefix_sec": 74.009979,
+  "build_sec": 0.119027,
+  "first_sec": 0.092311,
+  "benchmark_total_sec": 0.007161,
+  "benchmark_ms_per_iter": 0.358048,
+  "output_shape": [
+    1,
+    50,
+    32
+  ],
+  "state_shape": [
+    1,
+    32
+  ],
+  "prefix_summary_shape": [
+    1,
+    512
+  ],
+  "weight_shape": [
+    32,
+    32
+  ]
+}

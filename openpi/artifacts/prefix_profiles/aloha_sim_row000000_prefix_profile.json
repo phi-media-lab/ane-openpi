@@ -1,0 +1,77 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "load_sec": 174.26049095800045,
+  "preprocess_sec": 0.00011812499997176928,
+  "prefix_sec": 114.15035329199964,
+  "state_shape": [
+    1,
+    32
+  ],
+  "lang_tokens_shape": [
+    1,
+    48
+  ],
+  "lang_masks_shape": [
+    1,
+    48
+  ],
+  "image_shapes": [
+    [
+      1,
+      3,
+      224,
+      224
+    ],
+    [
+      1,
+      3,
+      224,
+      224
+    ],
+    [
+      1,
+      3,
+      224,
+      224
+    ]
+  ],
+  "image_mask_shapes": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "prefix_pad_masks_shape": [
+    1,
+    816
+  ],
+  "prefix_offsets_shape": [
+    1,
+    1
+  ],
+  "prefix_len": 816,
+  "prefix_active_tokens": [
+    260
+  ],
+  "num_layers": 18,
+  "key_cache_shape": [
+    1,
+    1,
+    816,
+    256
+  ],
+  "value_cache_shape": [
+    1,
+    1,
+    816,
+    256
+  ]
+}

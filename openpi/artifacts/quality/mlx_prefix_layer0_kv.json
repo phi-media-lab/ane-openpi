@@ -1,0 +1,53 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "benchmark_iters": 20,
+  "default_device": "Device(gpu, 0)",
+  "prototype": "native_mlx_prefix_layer0_kv",
+  "notes": [
+    "This prototype uses real PyTorch embed_prefix() outputs as the prefix hidden-state source.",
+    "It implements only prefix-side layer0 K/V generation for the paligemma language model.",
+    "It does not yet replace image/language embedding generation or multi-layer cache propagation."
+  ],
+  "load_sec": 163.033557,
+  "prefix_sec": 67.353674,
+  "build_sec": 0.0522,
+  "first_sec": 0.128601,
+  "benchmark_total_sec": 0.016717,
+  "benchmark_ms_per_iter": 0.835844,
+  "prefix_hidden_shape": [
+    1,
+    816,
+    2048
+  ],
+  "prefix_position_ids_shape": [
+    1,
+    816
+  ],
+  "target_key_shape": [
+    1,
+    1,
+    816,
+    256
+  ],
+  "target_value_shape": [
+    1,
+    1,
+    816,
+    256
+  ],
+  "num_kv_heads": 1,
+  "head_dim": 256,
+  "key_metrics": {
+    "max_abs_diff": 1.097e-05,
+    "mean_abs_diff": 3.4e-07,
+    "rms_diff": 6e-07
+  },
+  "value_metrics": {
+    "max_abs_diff": 1.001e-05,
+    "mean_abs_diff": 2.6e-07,
+    "rms_diff": 5.9e-07
+  }
+}

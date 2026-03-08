@@ -1,0 +1,19 @@
+{
+  "torch_shape": [
+    1,
+    50,
+    32
+  ],
+  "coreml_shape": [
+    1,
+    50,
+    32
+  ],
+  "max_abs_diff": 4.321933746337891,
+  "mean_abs_diff": 1.2032418251037598,
+  "rms_diff": 1.4837355993354582,
+  "rollout_steps": 5,
+  "compute_unit": "cpu_only",
+  "model_path": "artifacts/rollout5_debug_frozen.mlpackage",
+  "observation_path": null
+}

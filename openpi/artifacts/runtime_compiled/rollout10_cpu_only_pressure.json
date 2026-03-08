@@ -1,0 +1,710 @@
+{
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc",
+  "compute_unit": "cpu_only",
+  "timeout_sec": 120,
+  "poll_interval_sec": 5.0,
+  "snapshots": [
+    {
+      "elapsed_sec": 0.0,
+      "ps": {
+        "raw": "57289 57277 R+   00:00    848 435303408 /Users/fbsh/ane-openpi/openpi/.venv/bin/python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                               49608.",
+          "Pages active:                            319821.",
+          "Pages inactive:                          319759.",
+          "Pages speculative:                        34438.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        144502.",
+          "Pages purgeable:                           2722.",
+          "\"Translation faults\":                 573581741.",
+          "Pages copy-on-write:                   27400526.",
+          "Pages zero filled:                    190995482.",
+          "Pages reactivated:                     70411525.",
+          "Pages purged:                           8941126.",
+          "File-backed pages:                       322696.",
+          "Anonymous pages:                         351322.",
+          "Pages stored in compressor:             1217801.",
+          "Pages occupied by compressor:            131774.",
+          "Decompressions:                       153846167.",
+          "Compressions:                         217768383.",
+          "Pageins:                               32080893."
+        ],
+        "Pages free": 49608,
+        "Pages active": 319821,
+        "Pages inactive": 319759,
+        "Pages speculative": 34438,
+        "Pages throttled": 0,
+        "Pages wired down": 144502,
+        "Pages purgeable": 2722,
+        "\"Translation faults\"": 573581741,
+        "Pages copy-on-write": 27400526,
+        "Pages zero filled": 190995482,
+        "Pages reactivated": 70411525,
+        "Pages purged": 8941126,
+        "File-backed pages": 322696,
+        "Anonymous pages": 351322,
+        "Pages stored in compressor": 1217801,
+        "Pages occupied by compressor": 131774,
+        "Decompressions": 153846167,
+        "Compressions": 217768383,
+        "Pageins": 32080893,
+        "Pageouts": 1030276,
+        "Swapins": 92247081,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7638.25M  free = 1577.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 72%"
+      }
+    },
+    {
+      "elapsed_sec": 5.017,
+      "ps": {
+        "raw": "57289 57277 R+   00:05 468960 435983120 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                               13578.",
+          "Pages active:                            347312.",
+          "Pages inactive:                          320796.",
+          "Pages speculative:                        43142.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        144482.",
+          "Pages purgeable:                           2728.",
+          "\"Translation faults\":                 573669028.",
+          "Pages copy-on-write:                   27405919.",
+          "Pages zero filled:                    191045003.",
+          "Pages reactivated:                     70411526.",
+          "Pages purged:                           8941126.",
+          "File-backed pages:                       333284.",
+          "Anonymous pages:                         377966.",
+          "Pages stored in compressor:             1216018.",
+          "Pages occupied by compressor:            130543.",
+          "Decompressions:                       153846981.",
+          "Compressions:                         217768383.",
+          "Pageins:                               32082534."
+        ],
+        "Pages free": 13578,
+        "Pages active": 347312,
+        "Pages inactive": 320796,
+        "Pages speculative": 43142,
+        "Pages throttled": 0,
+        "Pages wired down": 144482,
+        "Pages purgeable": 2728,
+        "\"Translation faults\"": 573669028,
+        "Pages copy-on-write": 27405919,
+        "Pages zero filled": 191045003,
+        "Pages reactivated": 70411526,
+        "Pages purged": 8941126,
+        "File-backed pages": 333284,
+        "Anonymous pages": 377966,
+        "Pages stored in compressor": 1216018,
+        "Pages occupied by compressor": 130543,
+        "Decompressions": 153846981,
+        "Compressions": 217768383,
+        "Pageins": 32082534,
+        "Pageouts": 1030276,
+        "Swapins": 92247092,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7638.25M  free = 1577.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 72%"
+      }
+    },
+    {
+      "elapsed_sec": 10.035,
+      "ps": {
+        "raw": "57289 57277 R+   00:10 473328 435982560 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                6804.",
+          "Pages active:                            354979.",
+          "Pages inactive:                          319690.",
+          "Pages speculative:                        43664.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        144575.",
+          "Pages purgeable:                           2877.",
+          "\"Translation faults\":                 573756862.",
+          "Pages copy-on-write:                   27416522.",
+          "Pages zero filled:                    191065589.",
+          "Pages reactivated:                     70411530.",
+          "Pages purged:                           8941126.",
+          "File-backed pages:                       334704.",
+          "Anonymous pages:                         383629.",
+          "Pages stored in compressor:             1212062.",
+          "Pages occupied by compressor:            130169.",
+          "Decompressions:                       153850228.",
+          "Compressions:                         217768383.",
+          "Pageins:                               32084203."
+        ],
+        "Pages free": 6804,
+        "Pages active": 354979,
+        "Pages inactive": 319690,
+        "Pages speculative": 43664,
+        "Pages throttled": 0,
+        "Pages wired down": 144575,
+        "Pages purgeable": 2877,
+        "\"Translation faults\"": 573756862,
+        "Pages copy-on-write": 27416522,
+        "Pages zero filled": 191065589,
+        "Pages reactivated": 70411530,
+        "Pages purged": 8941126,
+        "File-backed pages": 334704,
+        "Anonymous pages": 383629,
+        "Pages stored in compressor": 1212062,
+        "Pages occupied by compressor": 130169,
+        "Decompressions": 153850228,
+        "Compressions": 217768383,
+        "Pageins": 32084203,
+        "Pageouts": 1030276,
+        "Swapins": 92247426,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7638.25M  free = 1577.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 72%"
+      }
+    },
+    {
+      "elapsed_sec": 15.053,
+      "ps": {
+        "raw": "57289 57277 U+   00:15 493824 435989216 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                6043.",
+          "Pages active:                            361214.",
+          "Pages inactive:                          339424.",
+          "Pages speculative:                        21838.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        146671.",
+          "Pages purgeable:                           2511.",
+          "\"Translation faults\":                 573824745.",
+          "Pages copy-on-write:                   27422145.",
+          "Pages zero filled:                    191081817.",
+          "Pages reactivated:                     70412004.",
+          "Pages purged:                           8941621.",
+          "File-backed pages:                       314861.",
+          "Anonymous pages:                         407615.",
+          "Pages stored in compressor:             1188344.",
+          "Pages occupied by compressor:            124765.",
+          "Decompressions:                       153873932.",
+          "Compressions:                         217768383.",
+          "Pageins:                               32086960."
+        ],
+        "Pages free": 6043,
+        "Pages active": 361214,
+        "Pages inactive": 339424,
+        "Pages speculative": 21838,
+        "Pages throttled": 0,
+        "Pages wired down": 146671,
+        "Pages purgeable": 2511,
+        "\"Translation faults\"": 573824745,
+        "Pages copy-on-write": 27422145,
+        "Pages zero filled": 191081817,
+        "Pages reactivated": 70412004,
+        "Pages purged": 8941621,
+        "File-backed pages": 314861,
+        "Anonymous pages": 407615,
+        "Pages stored in compressor": 1188344,
+        "Pages occupied by compressor": 124765,
+        "Decompressions": 153873932,
+        "Compressions": 217768383,
+        "Pageins": 32086960,
+        "Pageouts": 1030368,
+        "Swapins": 92248914,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7606.25M  free = 1609.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 72%"
+      }
+    },
+    {
+      "elapsed_sec": 20.076,
+      "ps": {
+        "raw": "57289 57277 R+   00:20 2980176 442957936 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                4471.",
+          "Pages active:                            342239.",
+          "Pages inactive:                          317982.",
+          "Pages speculative:                        23880.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        145191.",
+          "Pages purgeable:                           1620.",
+          "\"Translation faults\":                 574053915.",
+          "Pages copy-on-write:                   27426947.",
+          "Pages zero filled:                    191094359.",
+          "Pages reactivated:                     70486184.",
+          "Pages purged:                           8942461.",
+          "File-backed pages:                       401494.",
+          "Anonymous pages:                         282607.",
+          "Pages stored in compressor:             1283208.",
+          "Pages occupied by compressor:            166117.",
+          "Decompressions:                       153874468.",
+          "Compressions:                         217863942.",
+          "Pageins:                               32267685."
+        ],
+        "Pages free": 4471,
+        "Pages active": 342239,
+        "Pages inactive": 317982,
+        "Pages speculative": 23880,
+        "Pages throttled": 0,
+        "Pages wired down": 145191,
+        "Pages purgeable": 1620,
+        "\"Translation faults\"": 574053915,
+        "Pages copy-on-write": 27426947,
+        "Pages zero filled": 191094359,
+        "Pages reactivated": 70486184,
+        "Pages purged": 8942461,
+        "File-backed pages": 401494,
+        "Anonymous pages": 282607,
+        "Pages stored in compressor": 1283208,
+        "Pages occupied by compressor": 166117,
+        "Decompressions": 153874468,
+        "Compressions": 217863942,
+        "Pageins": 32267685,
+        "Pageouts": 1030395,
+        "Swapins": 92248953,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7606.25M  free = 1609.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 68%"
+      }
+    },
+    {
+      "elapsed_sec": 25.1,
+      "ps": {
+        "raw": "57289 57277 R+   00:25 3954240 442957936 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                3775.",
+          "Pages active:                            320020.",
+          "Pages inactive:                          318165.",
+          "Pages speculative:                         1717.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        149027.",
+          "Pages purgeable:                            119.",
+          "\"Translation faults\":                 574209642.",
+          "Pages copy-on-write:                   27432446.",
+          "Pages zero filled:                    191109379.",
+          "Pages reactivated:                     70487430.",
+          "Pages purged:                           8942707.",
+          "File-backed pages:                       442724.",
+          "Anonymous pages:                         197178.",
+          "Pages stored in compressor:             1363777.",
+          "Pages occupied by compressor:            207213.",
+          "Decompressions:                       153878128.",
+          "Compressions:                         217949207.",
+          "Pageins:                               32331077."
+        ],
+        "Pages free": 3775,
+        "Pages active": 320020,
+        "Pages inactive": 318165,
+        "Pages speculative": 1717,
+        "Pages throttled": 0,
+        "Pages wired down": 149027,
+        "Pages purgeable": 119,
+        "\"Translation faults\"": 574209642,
+        "Pages copy-on-write": 27432446,
+        "Pages zero filled": 191109379,
+        "Pages reactivated": 70487430,
+        "Pages purged": 8942707,
+        "File-backed pages": 442724,
+        "Anonymous pages": 197178,
+        "Pages stored in compressor": 1363777,
+        "Pages occupied by compressor": 207213,
+        "Decompressions": 153878128,
+        "Compressions": 217949207,
+        "Pageins": 32331077,
+        "Pageouts": 1030461,
+        "Swapins": 92248989,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7606.25M  free = 1609.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 64%"
+      }
+    },
+    {
+      "elapsed_sec": 30.121,
+      "ps": {
+        "raw": "57289 57277 R+   00:30 4931392 442957936 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                3697.",
+          "Pages active:                            310177.",
+          "Pages inactive:                          301510.",
+          "Pages speculative:                         8235.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        145216.",
+          "Pages purgeable:                           2644.",
+          "\"Translation faults\":                 574406794.",
+          "Pages copy-on-write:                   27437430.",
+          "Pages zero filled:                    191127591.",
+          "Pages reactivated:                     70582846.",
+          "Pages purged:                           8942799.",
+          "File-backed pages:                       491427.",
+          "Anonymous pages:                         128495.",
+          "Pages stored in compressor:             1411627.",
+          "Pages occupied by compressor:            231158.",
+          "Decompressions:                       153919583.",
+          "Compressions:                         218038604.",
+          "Pageins:                               32401555."
+        ],
+        "Pages free": 3697,
+        "Pages active": 310177,
+        "Pages inactive": 301510,
+        "Pages speculative": 8235,
+        "Pages throttled": 0,
+        "Pages wired down": 145216,
+        "Pages purgeable": 2644,
+        "\"Translation faults\"": 574406794,
+        "Pages copy-on-write": 27437430,
+        "Pages zero filled": 191127591,
+        "Pages reactivated": 70582846,
+        "Pages purged": 8942799,
+        "File-backed pages": 491427,
+        "Anonymous pages": 128495,
+        "Pages stored in compressor": 1411627,
+        "Pages occupied by compressor": 231158,
+        "Decompressions": 153919583,
+        "Compressions": 218038604,
+        "Pageins": 32401555,
+        "Pageouts": 1030559,
+        "Swapins": 92249053,
+        "Swapouts": 113589207
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7598.25M  free = 1617.75M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 62%"
+      }
+    },
+    {
+      "elapsed_sec": 35.222,
+      "ps": {
+        "raw": "57289 57277 R+   00:35 5596000 442957936 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                3942.",
+          "Pages active:                            299510.",
+          "Pages inactive:                          283818.",
+          "Pages speculative:                        14364.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        153419.",
+          "Pages purgeable:                           2181.",
+          "\"Translation faults\":                 574641208.",
+          "Pages copy-on-write:                   27443994.",
+          "Pages zero filled:                    191166233.",
+          "Pages reactivated:                     70634477.",
+          "Pages purged:                           8944412.",
+          "File-backed pages:                       478091.",
+          "Anonymous pages:                         119601.",
+          "Pages stored in compressor:             1434126.",
+          "Pages occupied by compressor:            244850.",
+          "Decompressions:                       153954358.",
+          "Compressions:                         218096670.",
+          "Pageins:                               32473579."
+        ],
+        "Pages free": 3942,
+        "Pages active": 299510,
+        "Pages inactive": 283818,
+        "Pages speculative": 14364,
+        "Pages throttled": 0,
+        "Pages wired down": 153419,
+        "Pages purgeable": 2181,
+        "\"Translation faults\"": 574641208,
+        "Pages copy-on-write": 27443994,
+        "Pages zero filled": 191166233,
+        "Pages reactivated": 70634477,
+        "Pages purged": 8944412,
+        "File-backed pages": 478091,
+        "Anonymous pages": 119601,
+        "Pages stored in compressor": 1434126,
+        "Pages occupied by compressor": 244850,
+        "Decompressions": 153954358,
+        "Compressions": 218096670,
+        "Pageins": 32473579,
+        "Pageouts": 1043132,
+        "Swapins": 92249577,
+        "Swapouts": 113589239
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7590.75M  free = 1625.25M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%"
+      }
+    },
+    {
+      "elapsed_sec": 40.244,
+      "ps": {
+        "raw": "57289 57277 R+   00:40 5742480 442957936 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                4017.",
+          "Pages active:                            303317.",
+          "Pages inactive:                          295946.",
+          "Pages speculative:                         6606.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        147197.",
+          "Pages purgeable:                           2376.",
+          "\"Translation faults\":                 574912957.",
+          "Pages copy-on-write:                   27454975.",
+          "Pages zero filled:                    191199094.",
+          "Pages reactivated:                     70701660.",
+          "Pages purged:                           8945445.",
+          "File-backed pages:                       479067.",
+          "Anonymous pages:                         126802.",
+          "Pages stored in compressor:             1435405.",
+          "Pages occupied by compressor:            242881.",
+          "Decompressions:                       154007092.",
+          "Compressions:                         218153590.",
+          "Pageins:                               32533434."
+        ],
+        "Pages free": 4017,
+        "Pages active": 303317,
+        "Pages inactive": 295946,
+        "Pages speculative": 6606,
+        "Pages throttled": 0,
+        "Pages wired down": 147197,
+        "Pages purgeable": 2376,
+        "\"Translation faults\"": 574912957,
+        "Pages copy-on-write": 27454975,
+        "Pages zero filled": 191199094,
+        "Pages reactivated": 70701660,
+        "Pages purged": 8945445,
+        "File-backed pages": 479067,
+        "Anonymous pages": 126802,
+        "Pages stored in compressor": 1435405,
+        "Pages occupied by compressor": 242881,
+        "Decompressions": 154007092,
+        "Compressions": 218153590,
+        "Pageins": 32533434,
+        "Pageouts": 1079356,
+        "Swapins": 92249604,
+        "Swapouts": 113589239
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7582.75M  free = 1633.25M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%"
+      }
+    },
+    {
+      "elapsed_sec": 45.269,
+      "ps": {
+        "raw": "57289 57277 U+   00:45 5456960 442957936 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                7077.",
+          "Pages active:                            310360.",
+          "Pages inactive:                          303167.",
+          "Pages speculative:                         7161.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        147264.",
+          "Pages purgeable:                           1531.",
+          "\"Translation faults\":                 575062580.",
+          "Pages copy-on-write:                   27460501.",
+          "Pages zero filled:                    191218256.",
+          "Pages reactivated:                     70714991.",
+          "Pages purged:                           8945757.",
+          "File-backed pages:                       459752.",
+          "Anonymous pages:                         160936.",
+          "Pages stored in compressor:             1404350.",
+          "Pages occupied by compressor:            224843.",
+          "Decompressions:                       154053257.",
+          "Compressions:                         218168994.",
+          "Pageins:                               32543738."
+        ],
+        "Pages free": 7077,
+        "Pages active": 310360,
+        "Pages inactive": 303167,
+        "Pages speculative": 7161,
+        "Pages throttled": 0,
+        "Pages wired down": 147264,
+        "Pages purgeable": 1531,
+        "\"Translation faults\"": 575062580,
+        "Pages copy-on-write": 27460501,
+        "Pages zero filled": 191218256,
+        "Pages reactivated": 70714991,
+        "Pages purged": 8945757,
+        "File-backed pages": 459752,
+        "Anonymous pages": 160936,
+        "Pages stored in compressor": 1404350,
+        "Pages occupied by compressor": 224843,
+        "Decompressions": 154053257,
+        "Compressions": 218168994,
+        "Pageins": 32543738,
+        "Pageouts": 1102331,
+        "Swapins": 92250274,
+        "Swapouts": 113589771
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7575.06M  free = 1640.94M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 62%"
+      }
+    },
+    {
+      "elapsed_sec": 50.306,
+      "ps": {
+        "raw": "57289 57277 R+   00:50 691952 436619696 /opt/homebrew/Cellar/python@3.11/3.11.9_1/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -c \\012import json\\012import pathlib\\012import time\\012import coremltools as ct\\012\\012compiled_model_path = pathlib.Path('/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc')\\012compute_unit = 'cpu_only'\\012mapping = {\\012    \"cpu_only\": ct.ComputeUnit.CPU_ONLY,\\012    \"cpu_and_ne\": ct.ComputeUnit.CPU_AND_NE,\\012}\\012\\012payload = {\\012    \"compiled_model_path\": str(compiled_model_path),\\012    \"compute_unit\": compute_unit,\\012    \"stage\": \"before_load\",\\012}\\012print(json.dumps(payload))\\012start = time.perf_counter()\\012ct.models.CompiledMLModel(str(compiled_model_path), compute_units=mapping[compute_unit])\\012payload[\"stage\"] = \"after_load\"\\012payload[\"load_sec\"] = time.perf_counter() - start\\012print(json.dumps(payload))\\012"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                                5426.",
+          "Pages active:                            311229.",
+          "Pages inactive:                          305477.",
+          "Pages speculative:                         5395.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        150479.",
+          "Pages purgeable:                           1947.",
+          "\"Translation faults\":                 575121688.",
+          "Pages copy-on-write:                   27465290.",
+          "Pages zero filled:                    191234399.",
+          "Pages reactivated:                     70715981.",
+          "Pages purged:                           8945777.",
+          "File-backed pages:                       452170.",
+          "Anonymous pages:                         169931.",
+          "Pages stored in compressor:             1395985.",
+          "Pages occupied by compressor:            221843.",
+          "Decompressions:                       154062130.",
+          "Compressions:                         218170537.",
+          "Pageins:                               32544875."
+        ],
+        "Pages free": 5426,
+        "Pages active": 311229,
+        "Pages inactive": 305477,
+        "Pages speculative": 5395,
+        "Pages throttled": 0,
+        "Pages wired down": 150479,
+        "Pages purgeable": 1947,
+        "\"Translation faults\"": 575121688,
+        "Pages copy-on-write": 27465290,
+        "Pages zero filled": 191234399,
+        "Pages reactivated": 70715981,
+        "Pages purged": 8945777,
+        "File-backed pages": 452170,
+        "Anonymous pages": 169931,
+        "Pages stored in compressor": 1395985,
+        "Pages occupied by compressor": 221843,
+        "Decompressions": 154062130,
+        "Compressions": 218170537,
+        "Pageins": 32544875,
+        "Pageouts": 1102366,
+        "Swapins": 92250305,
+        "Swapouts": 113589771
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7575.06M  free = 1640.94M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 62%"
+      }
+    },
+    {
+      "elapsed_sec": 55.333,
+      "ps": {
+        "raw": "57289 57277 Z+   00:55      0        0 <defunct>"
+      },
+      "vm_stat": {
+        "raw_head": [
+          "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+          "Pages free:                               14732.",
+          "Pages active:                            306409.",
+          "Pages inactive:                          298886.",
+          "Pages speculative:                        24447.",
+          "Pages throttled:                              0.",
+          "Pages wired down:                        147313.",
+          "Pages purgeable:                           2445.",
+          "\"Translation faults\":                 575217262.",
+          "Pages copy-on-write:                   27469298.",
+          "Pages zero filled:                    191248658.",
+          "Pages reactivated:                     70718000.",
+          "Pages purged:                           8945785.",
+          "File-backed pages:                       453225.",
+          "Anonymous pages:                         176517.",
+          "Pages stored in compressor:             1363487.",
+          "Pages occupied by compressor:            208119.",
+          "Decompressions:                       154094731.",
+          "Compressions:                         218174561.",
+          "Pageins:                               32546145."
+        ],
+        "Pages free": 14732,
+        "Pages active": 306409,
+        "Pages inactive": 298886,
+        "Pages speculative": 24447,
+        "Pages throttled": 0,
+        "Pages wired down": 147313,
+        "Pages purgeable": 2445,
+        "\"Translation faults\"": 575217262,
+        "Pages copy-on-write": 27469298,
+        "Pages zero filled": 191248658,
+        "Pages reactivated": 70718000,
+        "Pages purged": 8945785,
+        "File-backed pages": 453225,
+        "Anonymous pages": 176517,
+        "Pages stored in compressor": 1363487,
+        "Pages occupied by compressor": 208119,
+        "Decompressions": 154094731,
+        "Compressions": 218174561,
+        "Pageins": 32546145,
+        "Pageouts": 1102366,
+        "Swapins": 92250349,
+        "Swapouts": 113589771
+      },
+      "swap": {
+        "raw": "vm.swapusage: total = 9216.00M  used = 7575.06M  free = 1640.94M  (encrypted)"
+      },
+      "memory_pressure": {
+        "raw": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 64%"
+      }
+    }
+  ],
+  "run": {
+    "status": "completed",
+    "elapsed_sec": 55.34637,
+    "stdout": "{\"compiled_model_path\": \"/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc\", \"compute_unit\": \"cpu_only\", \"stage\": \"before_load\"}\n{\"compiled_model_path\": \"/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc\", \"compute_unit\": \"cpu_only\", \"stage\": \"after_load\", \"load_sec\": 48.4555049169976}",
+    "stderr": "Torch version 2.7.1 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested."
+  }
+}

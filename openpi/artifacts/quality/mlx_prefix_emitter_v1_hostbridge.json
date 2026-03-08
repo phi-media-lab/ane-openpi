@@ -1,0 +1,83 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "prefix_mode": "observation",
+  "export_precision": "float16",
+  "seed": 0,
+  "benchmark_iters": 20,
+  "load_sec": 181.991309,
+  "prefix_sec": 65.20444,
+  "prefix_len": 816,
+  "num_layers": 18,
+  "frozen_aux_keys": [
+    "prefix_pad_masks",
+    "prefix_offsets"
+  ],
+  "frozen_aux_shapes": {
+    "prefix_pad_masks": [
+      1,
+      816
+    ],
+    "prefix_offsets": [
+      1,
+      1
+    ]
+  },
+  "feed_shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ],
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "materialize_sec": 0.017663,
+  "first_sec": 0.044436,
+  "benchmark_total_sec": 0.002458,
+  "benchmark_ms_per_iter": 0.1229,
+  "output_shapes": {
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "default_device": "Device(gpu, 0)",
+  "notes": [
+    "This host-bridge prototype uses real PyTorch prepare_prefix() outputs from observation.",
+    "It validates the exact Bridge V1 emitter contract on full 18-layer prefix caches inside MLX.",
+    "It is still not a real MLX prefix implementation."
+  ]
+}

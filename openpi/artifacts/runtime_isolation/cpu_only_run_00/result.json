@@ -1,0 +1,16 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "compute_unit": "cpu_only",
+  "home": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00",
+  "cache_dir": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "cache_bytes_before": 0,
+  "stage": "after_load",
+  "load_sec": 54.929474,
+  "cache_bytes_after_load": 0,
+  "inputs": [
+    "x_init"
+  ],
+  "outputs": [
+    "v_t"
+  ]
+}

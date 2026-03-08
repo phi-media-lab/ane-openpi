@@ -1,0 +1,86 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_fp16.mlpackage",
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_fp16_cpu_and_ne.mlmodelc",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "compute_unit": "cpu_and_ne",
+  "seed": 0,
+  "warmup_iters": 1,
+  "benchmark_iters": 3,
+  "save_feed_npz": "openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_bridge_v1_mlx_prefix_feed.npz",
+  "bridge_mode": "mlx_full_prefix_hostbridge",
+  "load_sec": 174.642685,
+  "prefix_sec": 13.179002,
+  "mlx_build_sec": 54.023071,
+  "mlx_emitter_sec": 45.428379,
+  "prefix_len": 816,
+  "num_layers": 18,
+  "feed_shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ],
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "frozen_aux_keys": [
+    "prefix_pad_masks",
+    "prefix_offsets"
+  ],
+  "frozen_aux_shapes": {
+    "prefix_pad_masks": [
+      1,
+      816
+    ],
+    "prefix_offsets": [
+      1,
+      1
+    ]
+  },
+  "notes": [
+    "This host-bridge path still uses PyTorch embed_prefix() to supply prefix hidden states.",
+    "MLX generates the full 18-layer packed KV cache that is consumed by Bridge V1."
+  ],
+  "saved_feed_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_bridge_v1_mlx_prefix_feed.npz",
+  "saved_feed_npz_bytes": 15044838,
+  "compile_sec": 0.0,
+  "runtime_load_sec": 86.10714,
+  "first_predict_sec": 0.268193,
+  "first_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  },
+  "warmup_total_sec": 0.223551,
+  "warmup_ms_per_iter": 223.551,
+  "benchmark_total_ms": 603.154458,
+  "benchmark_ms_per_iter": 201.051486,
+  "final_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  }
+}

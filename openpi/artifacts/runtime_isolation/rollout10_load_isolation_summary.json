@@ -1,0 +1,47 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "timeout_sec": 90,
+  "runs": [
+    {
+      "compute_unit": "cpu_only",
+      "status": "completed",
+      "elapsed_sec": 58.224261,
+      "home": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00",
+      "result_json": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00/result.json",
+      "stdout": "{\n  \"model_path\": \"/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage\",\n  \"compute_unit\": \"cpu_only\",\n  \"home\": \"/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00\",\n  \"cache_dir\": \"/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache\",\n  \"cache_bytes_before\": 0,\n  \"stage\": \"after_load\",\n  \"load_sec\": 54.929474,\n  \"cache_bytes_after_load\": 0,\n  \"inputs\": [\n    \"x_init\"\n  ],\n  \"outputs\": [\n    \"v_t\"\n  ]\n}",
+      "stderr": "Torch version 2.7.1 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested.",
+      "partial": {
+        "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+        "compute_unit": "cpu_only",
+        "home": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00",
+        "cache_dir": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_only_run_00/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+        "cache_bytes_before": 0,
+        "stage": "after_load",
+        "load_sec": 54.929474,
+        "cache_bytes_after_load": 0,
+        "inputs": [
+          "x_init"
+        ],
+        "outputs": [
+          "v_t"
+        ]
+      }
+    },
+    {
+      "compute_unit": "cpu_and_ne",
+      "status": "timeout",
+      "elapsed_sec": 90.031804,
+      "home": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_and_ne_run_01",
+      "result_json": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_and_ne_run_01/result.json",
+      "stderr": "Torch version 2.7.1 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested.",
+      "partial": {
+        "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+        "compute_unit": "cpu_and_ne",
+        "home": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_and_ne_run_01",
+        "cache_dir": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_isolation/cpu_and_ne_run_01/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+        "cache_bytes_before": 0,
+        "stage": "before_load"
+      }
+    }
+  ]
+}

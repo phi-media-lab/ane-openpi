@@ -1,0 +1,77 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "checkpoint_dir": "/Users/fbsh/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16",
+  "observation_path": "openpi/artifacts/observations/aloha_sim_row000000.npz",
+  "device": "cpu",
+  "benchmark_iters": 3,
+  "default_device": "Device(gpu, 0)",
+  "prototype": "native_mlx_prefix_full_cache",
+  "notes": [
+    "This prototype uses real PyTorch embed_prefix() outputs as the prefix hidden-state source.",
+    "It implements full 18-layer prefix-side attention/MLP propagation for the paligemma language model.",
+    "It still does not replace image/language embedding generation."
+  ],
+  "load_sec": 163.385117,
+  "prefix_sec": 66.606675,
+  "build_sec": 64.137705,
+  "first_sec": 68.145429,
+  "benchmark_total_sec": 27.958389,
+  "benchmark_ms_per_iter": 9319.463028,
+  "prefix_hidden_shape": [
+    1,
+    816,
+    2048
+  ],
+  "attention_mask_shape": [
+    1,
+    1,
+    816,
+    816
+  ],
+  "packed_key_shape": [
+    18,
+    1,
+    1,
+    816,
+    256
+  ],
+  "packed_value_shape": [
+    18,
+    1,
+    1,
+    816,
+    256
+  ],
+  "key_metrics_aggregate": {
+    "avg_max_abs_diff": 2.793e-05,
+    "avg_mean_abs_diff": 1.04e-06,
+    "avg_rms_diff": 1.8e-06,
+    "worst_max_abs_diff": 9.155e-05
+  },
+  "value_metrics_aggregate": {
+    "avg_max_abs_diff": 4.619e-05,
+    "avg_mean_abs_diff": 2.05e-06,
+    "avg_rms_diff": 3.63e-06,
+    "worst_max_abs_diff": 0.00023627
+  },
+  "layer0_key_metrics": {
+    "max_abs_diff": 1.097e-05,
+    "mean_abs_diff": 3.4e-07,
+    "rms_diff": 5.9e-07
+  },
+  "layer0_value_metrics": {
+    "max_abs_diff": 9.06e-06,
+    "mean_abs_diff": 2.6e-07,
+    "rms_diff": 5.7e-07
+  },
+  "layer17_key_metrics": {
+    "max_abs_diff": 9.155e-05,
+    "mean_abs_diff": 4.02e-06,
+    "rms_diff": 7.57e-06
+  },
+  "layer17_value_metrics": {
+    "max_abs_diff": 0.00023627,
+    "mean_abs_diff": 1.141e-05,
+    "rms_diff": 2.065e-05
+  }
+}

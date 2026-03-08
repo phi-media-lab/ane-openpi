@@ -1,0 +1,10 @@
+checkpoint=~/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch_bf16/model.safetensors
+config=pi0_aloha_sim
+observation=artifacts/observation_template_debug.npz
+prefix_mode=text_only
+load_sec=136.045
+prefix_sec=4.173
+suffix_sec=0.779
+out_shape=[1, 50, 32]
+out_dtype=torch.float32
+param_dtype=torch.float32

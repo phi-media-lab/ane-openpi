@@ -1,0 +1,47 @@
+{
+  "model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/rollout10_pi0_base_bf16_aloha_obs_frozen.mlpackage",
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout10_pi0_base_bf16_aloha_obs_frozen_cpu_only.mlmodelc",
+  "compute_unit": "cpu_only",
+  "seed": 0,
+  "input_fill": "normal",
+  "warmup_iters": 0,
+  "benchmark_iters": 1,
+  "force_recompile": false,
+  "skip_predict": false,
+  "e5rt_cache_dir": "/Users/fbsh/Library/Caches/org.python.python/com.apple.e5rt.e5bundlecache",
+  "inputs": [
+    {
+      "name": "x_init",
+      "shape": [
+        1,
+        50,
+        32
+      ]
+    }
+  ],
+  "outputs": [
+    "v_t"
+  ],
+  "cache_bytes_before": 34186890758,
+  "compile_needed": false,
+  "compile_sec": 0.0,
+  "cache_bytes_after_compile": 34186890758,
+  "load_sec": 0.383695,
+  "cache_bytes_after_load": 34186890758,
+  "feed_shapes": {
+    "x_init": [
+      1,
+      50,
+      32
+    ]
+  },
+  "first_predict_sec": 44.484074,
+  "first_output_shapes": {
+    "v_t": [
+      1,
+      50,
+      32
+    ]
+  },
+  "cache_bytes_after_first_predict": 34186890758
+}

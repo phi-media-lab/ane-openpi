@@ -1,0 +1,15 @@
+.DS_Store
+.vscode/
+openpi/.venv/
+openpi/.pytest_cache/
+openpi/__pycache__/
+openpi/**/__pycache__/
+openpi/artifacts/*.mlpackage/
+openpi/artifacts/**/*.mlpackage/
+openpi/artifacts/*.mlmodelc/
+openpi/artifacts/**/*.mlmodelc/
+openpi/artifacts/*.ts
+openpi/artifacts/**/*.ts
+openpi/artifacts/private_api_spike/
+openpi/artifacts/runtime_compiled/*extract*/
+openpi/artifacts/runtime_compiled/*.mlmodelc/

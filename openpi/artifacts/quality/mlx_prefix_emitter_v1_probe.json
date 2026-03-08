@@ -1,0 +1,37 @@
+{
+  "feed_npz": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout8_pi0_base_bf16_aloha_obs_dynamic_packed_constaux_feed_v1.npz",
+  "default_device": "Device(gpu, 0)",
+  "benchmark_iters": 20,
+  "materialize_sec": 0.006321,
+  "first_sec": 0.189282,
+  "benchmark_total_sec": 0.002073,
+  "benchmark_ms_per_iter": 0.103629,
+  "output_shapes": {
+    "state_workaround": [
+      1,
+      32
+    ],
+    "key_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ],
+    "value_cache_packed": [
+      18,
+      1,
+      1,
+      816,
+      256
+    ]
+  },
+  "layer_count": 18,
+  "prefix_len": 816,
+  "head_dim": 256,
+  "notes": [
+    "This is a Bridge V1 emitter skeleton, not a real MLX prefix implementation.",
+    "It validates the exact 3-output contract that a future MLX prefix emitter must produce.",
+    "The compiled function touches every layer and returns state + packed KV in Bridge V1 layout."
+  ]
+}

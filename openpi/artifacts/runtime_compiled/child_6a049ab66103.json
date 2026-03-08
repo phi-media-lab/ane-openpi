@@ -1,0 +1,5 @@
+{
+  "compiled_model_path": "/Users/fbsh/ane-openpi/openpi/artifacts/runtime_compiled/rollout5_pi0_base_bf16_frozen_cpu_and_ne_6a049ab66103.mlmodelc",
+  "compute_unit": "cpu_and_ne",
+  "stage": "before_load"
+}

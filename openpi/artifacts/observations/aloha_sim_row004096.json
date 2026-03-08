@@ -1,0 +1,84 @@
+{
+  "config_name": "pi0_aloha_sim",
+  "repo_id": "lerobot/aloha_sim_transfer_cube_human",
+  "parquet_path": "data/chunk-000/file-000.parquet",
+  "video_key": "observation.images.top",
+  "video_path": "videos/observation.images.top/chunk-000/file-000.mp4",
+  "row_index": 4096,
+  "frame_index": 96,
+  "episode_index": 10,
+  "timestamp": 1.9199999570846558,
+  "prompt": "Transfer cube",
+  "output_path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row004096.npz",
+  "observation_summary": {
+    "path": "/Users/fbsh/ane-openpi/openpi/artifacts/observations/aloha_sim_row004096.npz",
+    "keys": {
+      "state": {
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "float64"
+      },
+      "image.base_0_rgb": {
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "image.left_wrist_0_rgb": {
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "image.right_wrist_0_rgb": {
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "uint8"
+      },
+      "image_mask.base_0_rgb": {
+        "shape": [
+          1
+        ],
+        "dtype": "bool"
+      },
+      "image_mask.left_wrist_0_rgb": {
+        "shape": [
+          1
+        ],
+        "dtype": "bool"
+      },
+      "image_mask.right_wrist_0_rgb": {
+        "shape": [
+          1
+        ],
+        "dtype": "bool"
+      },
+      "tokenized_prompt": {
+        "shape": [
+          1,
+          48
+        ],
+        "dtype": "int64"
+      },
+      "tokenized_prompt_mask": {
+        "shape": [
+          1,
+          48
+        ],
+        "dtype": "bool"
+      }
+    }
+  }
+}
